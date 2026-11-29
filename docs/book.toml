@@ -9,7 +9,7 @@ description = "PgOSM Flex provides high quality OpenStreetMap datasets in PostGI
 default-theme = "rust"
 preferred-dark-theme = "navy"
 git-repository-url = "https://github.com/rustprooflabs/pgosm-flex"
-git-repository-icon = "fa-github"
+git-repository-icon = "fab-github"
 edit-url-template = "https://github.com/rustprooflabs/pgosm-flex/edit/main/docs/{path}"
 
 #[preprocessor.variables.variables]
